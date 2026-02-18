@@ -1,0 +1,125 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diaporama - Copystrategie Jus IRA</title>
+  <link rel="icon" type="image/png" href="assets/brand/favicon-can-ira.png" />
+  <link rel="shortcut icon" href="assets/brand/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-bg"></div>
+  <div class="sr-only" id="srAnnounce" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="chrome" role="banner">
+    <div class="brand">
+      <img src="assets/brand/logo-jus-ira-bnin-YrDJnBpl0Phz8jlz.png" alt="Logo IRA" class="brand-logo" />
+      <span id="brandTitle">COPYSTRATEGIE JUS IRA</span>
+    </div>
+    <div class="chrome-actions">
+      <button id="prevBtn" class="btn" aria-label="Slide precedente">Precedent</button>
+      <button id="nextBtn" class="btn" aria-label="Slide suivante">Suivant</button>
+      <button id="downloadBtn" class="btn" aria-label="Telecharger en PDF">PDF</button>
+      <button id="pngBtn" class="btn" aria-label="Telecharger slide en PNG">PNG</button>
+      <button id="helpBtn" class="btn" aria-label="Afficher aide clavier">Aide</button>
+      <button id="fullscreenBtn" class="btn btn-strong" aria-label="Activer plein ecran">Plein ecran</button>
+    </div>
+  </header>
+
+  <div id="helpOverlay" class="help-overlay" hidden>
+    <div class="help-card">
+      <h3>Raccourcis clavier</h3>
+      <p>Fleches / Espace / Entree: slide suivante</p>
+      <p>Fleche gauche / Backspace: slide precedente</p>
+      <p>Home / End: premiere / derniere slide</p>
+      <p>F: plein ecran</p>
+      <p>Ctrl+P: export PDF</p>
+      <p>?: afficher/cacher cette aide</p>
+      <button id="closeHelpBtn" type="button" class="btn btn-strong">Fermer</button>
+    </div>
+  </div>
+
+  <div id="resumeToast" class="resume-toast" hidden>
+    <p>Reprendre la presentation la ou vous etiez ?</p>
+    <button id="resumeYesBtn" class="btn btn-strong">Reprendre</button>
+    <button id="resumeNoBtn" class="btn">Recommencer</button>
+  </div>
+
+  <main class="deck-wrap">
+    <section class="deck" id="deck" aria-live="polite" aria-atomic="true">
+      <article class="slide active" data-kind="hero" data-title="Ouverture" style="--bg-image: url('assets/brand/jusirabenin-bgd-YbNJW6G83eT6DR2e.jpg')">
+        <div class="slide-marker">01</div><div class="tint tint-hero"></div>
+        <div class="slide-content hero-layout">
+          <div class="content-card build build-1"><p class="tag">PRESENTATION MARQUE</p><h1>JUS IRA</h1><p class="lead">Un gout 100% naturel, ne de notre terre, pour une energie vraie et partagee.</p><div class="chips"><span>Naturel</span><span>Authentique</span><span>Energisant</span><span>Local</span></div></div>
+          <div class="hero-pack build build-2"><img src="assets/brand/store_01hz60kyfkcectxhmyq7q1vpkk-assets-1717123312181-iraananas.jpg-removebg-preview-AR01QNr8WZhDbEx6.png" alt="Produit IRA" /></div>
+        </div>
+      </article>
+
+      <article class="slide" data-kind="section" data-title="Cible" style="--bg-image: url('assets/brand/492195900_122108561582834154_6396173326044604876_n-YNq2vV49j3ik2xzE.jpg')">
+        <div class="slide-marker">02</div><div class="tint tint-sun"></div>
+        <div class="slide-content"><div class="content-card build build-1"><h2>Cible</h2><p class="subtitle">Segments prioritaires</p></div><div class="trio"><div class="glass build build-2"><h3>Jeunes urbains (18-35 ans)</h3><p>Actifs, dynamiques, attentifs a leur bien-etre et a leur alimentation.</p></div><div class="glass build build-3"><h3>Familles</h3><p>Recherche d'une boisson saine, fiable et appreciee par tous.</p></div><div class="glass build build-4"><h3>Consommateurs engages</h3><p>Sensibles aux produits locaux, authentiques et porteurs de sens.</p></div></div></div>
+      </article>
+
+      <article class="slide" data-kind="section" data-title="Benefice" style="--bg-image: url('assets/brand/487123274_1315853126180528_2832609942343544095_n-YbNJoXKMPKfw95za.jpg')">
+        <div class="slide-marker">03</div><div class="tint tint-green"></div>
+        <div class="slide-content split"><div class="content-card build build-1"><h2>Benefice</h2><p class="big">Un jus 100% naturel qui apporte gout authentique, fraicheur et energie saine.</p><ul class="clean-list"><li class="build build-2">Plaisir gustatif immediat</li><li class="build build-3">Energie plus saine au quotidien</li><li class="build build-4">Lien direct avec la production locale</li></ul></div><div class="fruit-circle build build-3"><img src="assets/brand/store_01hz60kyfkcectxhmyq7q1vpkk-assets-1717123312181-iraananas.jpg-removebg-preview-AR01QNr8WZhDbEx6.png" alt="Produit IRA" /></div></div>
+      </article>
+
+      <article class="slide" data-kind="proof" data-title="Preuves" style="--bg-image: url('assets/brand/485374601_122174594762342668_3648433348964716773_n-AE0r1EKyDNhqz8MG.jpg')">
+  <div class="slide-marker">04</div><div class="tint tint-blue"></div>
+  <div class="slide-content">
+    <div class="content-card build build-1"><h2>Preuves</h2><p class="subtitle">Elements factuels qui soutiennent la promesse</p></div>
+    <div class="proof-grid">
+      <div class="proof build build-2"><span>01</span><p>Jus 100% fruits, sans sucre ajoute, sans conservateurs.</p></div>
+      <div class="proof build build-3"><span>02</span><p>Ananas selectionnes localement a Allada, Benin.</p></div>
+      <div class="proof build build-4"><span>03</span><p>Methode de production preservant gout naturel et fraicheur.</p></div>
+      <div class="proof build build-5"><span>04</span><p>Contribution directe a l'economie locale et aux agriculteurs.</p></div>
+    </div>
+  </div>
+</article>
+
+      <article class="slide" data-kind="quote" data-title="Promesse" style="--bg-image: url('assets/brand/486321619_122174594540342668_3940073632035546732_n-mnlJM2VEVphpy3ea.jpg')">
+        <div class="slide-marker">05</div><div class="tint tint-orange"></div>
+        <div class="slide-content center"><div class="content-card content-card-center build build-1"><h2>Promesse</h2><blockquote class="build build-2">Chaque gorgee est authentique, saine et locale.</blockquote><p class="lead build build-3">Un gout 100% naturel, ne de notre terre, pour une energie vraie et partagee.</p></div></div>
+      </article>
+
+      <article class="slide" data-kind="section" data-title="Ton" style="--bg-image: url('assets/brand/492195900_122108561582834154_6396173326044604876_n-YNq2vV49j3ik2xzE.jpg')">
+        <div class="slide-marker">06</div><div class="tint tint-sun"></div>
+        <div class="slide-content"><div class="content-card build build-1"><h2>Ton de communication</h2><p class="subtitle">Style relationnel de la marque</p></div><div class="tone-grid"><div class="tone build build-2"><h3>Authentique</h3><p>Parole vraie, enracinee dans le local.</p></div><div class="tone build build-3"><h3>Chaleureux</h3><p>Plaisir de la naturalite et partage.</p></div><div class="tone build build-4"><h3>Optimiste</h3><p>Univers lumineux, simple, engageant.</p></div></div></div>
+      </article>
+
+      <article class="slide" data-kind="closing" data-title="Conclusion" style="--bg-image: url('assets/brand/487123274_1315853126180528_2832609942343544095_n-YbNJoXKMPKfw95za.jpg')">
+        <div class="slide-marker">07</div><div class="tint tint-end"></div>
+        <div class="slide-content center"><div class="content-card content-card-center build build-1"><p class="tag">CONCLUSION</p><h2>JUS IRA</h2><p class="lead">Le choix local, sain et vibrant pour une generation qui veut du vrai.</p><p class="hint">Touches: Fleches, Espace, Entree, F (plein ecran).</p></div></div>
+      </article>
+    </section>
+
+    <div class="interpage" id="interpage" aria-hidden="true">
+      <div class="interpage-wipe"></div>
+      <div class="interpage-trail"></div>
+      <div class="splash-particles"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <img class="flying-can" src="assets/brand/store_01hz60kyfkcectxhmyq7q1vpkk-assets-1717123312181-iraananas.jpg-removebg-preview-AR01QNr8WZhDbEx6.png" alt="" />
+      <p class="interpage-label">JUS IRA</p>
+    </div>
+
+    <aside class="dots" id="dots" aria-label="Navigation slides"></aside>
+  </main>
+
+  <footer class="statusbar">
+    <div class="status-left"><span id="slideTitle">Ouverture</span><span id="counter">1 / 7</span></div>
+    <div class="progress"><span id="progressFill"></span></div>
+  </footer>
+
+  <script src="vendor/html2canvas.min.js"></script>
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
